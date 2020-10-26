@@ -9,7 +9,3 @@ Now that we had our master palette (about 65 colors including BLACK&WHITE), it w
 
 
 I then selected the GPL file that was generated in GIMP - this made a new button appear called **Remap**. By loading the new palette, we could see the colors were now wrong because the sprites indexing was offset, Remap fixes this and updates the sprite image to reference our master palette. We can now export the corrected image that we can use in nico.
-
-## Sprites that we have fixed the indexing of:
- - explosion
- - ship
